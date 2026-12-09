@@ -1,0 +1,689 @@
+/* =====================================
+   1. GOOGLE FONTS & GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #ff5caa;
+    --light-pink: #ffb6d9;
+    --purple: #9b5de5;
+    --dark-purple: #5a189a;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #2b1055,
+        #7597de,
+        #ff7eb3,
+        #ff758c
+    );
+
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* =====================================
+   2. SECTION SETTINGS
+===================================== */
+
+.section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 30px 18px;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+.section.active {
+    display: flex;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   3. COMMON GLASS CARD DESIGN
+===================================== */
+
+.lock-card,
+.welcome-card,
+.content-card,
+.birthday-card {
+
+    width: 100%;
+    max-width: 650px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    border-radius: 28px;
+
+    background: rgba(255, 255, 255, 0.16);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    box-shadow:
+        0 15px 45px rgba(30, 0, 60, 0.25),
+        inset 0 0 20px rgba(255, 255, 255, 0.08);
+
+}
+
+
+/* =====================================
+   4. HEADINGS & TEXT
+===================================== */
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: clamp(35px, 7vw, 55px);
+
+    margin-bottom: 18px;
+
+    color: #ffffff;
+
+    text-shadow: 0 3px 15px rgba(255, 80, 170, 0.5);
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: clamp(27px, 5vw, 38px);
+
+    margin: 18px 0;
+
+    color: #ffe0f0;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #fff4fa;
+}
+
+.small-text {
+    font-size: 12px;
+    margin-top: 12px;
+    opacity: 0.85;
+}
+
+
+/* =====================================
+   5. PASSWORD SCREEN
+===================================== */
+
+.lock-icon {
+    font-size: 75px;
+    margin-bottom: 20px;
+
+    animation: heartbeat 1.8s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+#passwordForm {
+    margin-top: 28px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+
+    border: 2px solid rgba(255,255,255,0.5);
+
+    border-radius: 15px;
+
+    outline: none;
+
+    background: rgba(255,255,255,0.2);
+
+    color: white;
+
+    font-size: 14px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #ffe5f1;
+}
+
+input:focus {
+    border-color: #ffb6d9;
+    box-shadow: 0 0 18px rgba(255,255,255,0.4);
+}
+
+
+/* =====================================
+   6. BUTTON DESIGN
+===================================== */
+
+button {
+    border: none;
+    cursor: pointer;
+
+    padding: 15px 25px;
+
+    border-radius: 50px;
+
+    background: linear-gradient(
+        135deg,
+        #ff4d9d,
+        #c850c0
+    );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-top: 20px;
+
+    box-shadow: 0 8px 25px rgba(255, 50, 150, 0.35);
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow: 0 12px 30px rgba(255, 50, 150, 0.55);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+#passwordForm button {
+    width: 100%;
+}
+
+
+/* =====================================
+   7. PASSWORD ERROR MESSAGE
+===================================== */
+
+#passwordMessage {
+    margin-top: 15px;
+    color: #ffe1ed;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   8. WELCOME SCREEN
+===================================== */
+
+.welcome-heart {
+    font-size: 85px;
+    margin-bottom: 15px;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+.love-text {
+    margin-top: 15px;
+    color: #ffe0f0;
+}
+
+/* LOVE QUESTION PAGE */
+
+.love-question {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.love-question h2 {
+    color: #ff4f87;
+    margin-bottom: 15px;
+}
+
+.love-question p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.love-options {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    min-height: 130px;
+}
+
+.choice-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4f87;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.choice-btn:hover {
+    transform: scale(1.05);
+}
+
+#loveNoBtn {
+    background: #777;
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#loveResponse {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ff4081;
+    font-size: 22px;
+    min-height: 45px;
+}
+
+/* =====================================
+   9. PHOTO GALLERY
+===================================== */
+
+.photo-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+
+    margin: 30px 0;
+}
+
+.photo-card {
+    background: rgba(255,255,255,0.2);
+
+    padding: 10px;
+
+    border-radius: 18px;
+
+    transition: 0.4s;
+
+    overflow: hidden;
+}
+
+.photo-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 180px;
+
+   
+    object-fit: contain;
+
+    border-radius: 12px;
+}
+
+.photo-card p {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   10. SORRY SECTION
+===================================== */
+
+.sorry-icon {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.sorry-message {
+    background: rgba(255,255,255,0.13);
+
+    padding: 25px 18px;
+
+    margin-top: 25px;
+
+    border-radius: 20px;
+}
+
+.sorry-message p {
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   11. LOVE LETTER SECTION
+===================================== */
+
+.envelope {
+    font-size: 80px;
+    margin-bottom: 20px;
+
+    animation: heartbeat 2s infinite;
+}
+
+.love-letter {
+    background: #fff0f6;
+
+    color: #8e3569;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    margin-top: 25px;
+
+    text-align: left;
+
+    animation: fadeIn 0.7s ease;
+}
+
+.love-letter h2 {
+    color: #d63384;
+    text-align: center;
+}
+
+.love-letter p {
+    color: #74415d;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* =====================================
+   12. REASONS SECTION
+===================================== */
+
+.reasons-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.reason-card {
+    padding: 25px 12px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.2);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    transition: 0.3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-7px);
+    background: rgba(255,255,255,0.3);
+}
+
+.reason-card span {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   13. BIRTHDAY FINAL SCREEN
+===================================== */
+
+.birthday-icon {
+    font-size: 95px;
+    margin-bottom: 20px;
+
+    animation: birthdayBounce 2s infinite;
+}
+
+@keyframes birthdayBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.final-message {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 27px;
+
+    margin: 25px 0;
+
+    color: #ffe0f0;
+}
+
+.celebration {
+    font-size: 30px;
+    margin: 25px 0;
+
+    animation: heartbeat 2s infinite;
+}
+
+
+/* =====================================
+   14. FLOATING HEARTS
+===================================== */
+
+.hearts-container {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.floating-heart {
+    position: absolute;
+
+    bottom: -50px;
+
+    animation: floatUp linear forwards;
+
+    opacity: 0.7;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* =====================================
+   15. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 20px 14px;
+    }
+
+    .lock-card,
+    .welcome-card,
+    .content-card,
+    .birthday-card {
+        padding: 30px 18px;
+
+        border-radius: 23px;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    p {
+        font-size: 13px;
+    }
+
+    .photo-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .photo-card img {
+        height: 135px;
+    }
+
+    .reasons-container {
+        gap: 10px;
+    }
+
+    .reason-card {
+        padding: 20px 8px;
+    }
+
+    .reason-card h3 {
+        font-size: 12px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px 12px;
+    }
+
+    .love-letter {
+        padding: 18px;
+    }
+
+    .final-message {
+        font-size: 23px;
+    }
+
+}
+
+
+/* =====================================
+   16. SMALL MOBILE SCREEN
+===================================== */
+
+@media (max-width: 360px) {
+
+    h1 {
+        font-size: 33px;
+    }
+
+    .lock-icon {
+        font-size: 60px;
+    }
+
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* STEP COMPLETE BUTTON */
+
+.step-complete-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 13px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ff4f87;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.step-complete-btn:hover {
+    transform: scale(1.08);
+    background: #ff2670;
+}

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little World Made Just For You ❤️</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 1: PASSWORD LOCK -->
+    <!-- ============================= -->
+
+    <section id="passwordSection" class="section active">
+
+        <div class="lock-card">
+
+            <div class="lock-icon">🔐</div>
+
+            <h1>Hey Princess!</h1>
+
+            <p>
+                This little world is created
+                especially for you.
+            </p>
+
+            <p class="small-text">
+                Only someone special can enter ❤️
+            </p>
+
+            <form id="passwordForm">
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Enter Your Secret Password"
+                    required
+                >
+
+                <button type="submit">
+                    Unlock My Surprise 💗
+                </button>
+
+            </form>
+
+            <p id="passwordMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 2: WELCOME -->
+    <!-- ============================= -->
+
+    <section id="welcomeSection" class="section">
+
+        <div class="welcome-card">
+
+            <div class="welcome-heart">💖</div>
+
+            <h1>Welcome My Princess!</h1>
+
+            <p>
+                Finally, you are here.
+                I have something special prepared
+                just for you.
+            </p>
+
+            <p class="love-text">
+                Every little surprise here
+                has a piece of my heart.
+            </p>
+
+            <button class="next-btn" data-next="loveQuestionSection">
+                Start Our Journey →
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- LOVE QUESTION PAGE -->
+
+<section id="loveQuestionSection" class="section">
+
+    <div class="content-card love-question">
+
+        <h2>I Love You, Jana ❤️</h2>
+
+        <p>Do you love me too? 🥺</p>
+
+        <div class="love-options">
+
+            <button id="loveYesBtn" class="choice-btn">
+                I Love You Too, Sir Ji ❤️
+            </button>
+
+            <button id="loveNoBtn" class="choice-btn">
+                I Hate You 😒
+            </button>
+
+        </div>
+
+        <h3 id="loveResponse"></h3>
+
+        <button class="next-btn" data-next="memoriesSection">
+            Next Surprise 💖
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 3: OUR MEMORIES -->
+    <!-- ============================= -->
+
+    <section id="memoriesSection" class="section">
+
+        <div class="content-card">
+
+            <h1>Our Beautiful Memories 📸</h1>
+
+            <p>
+                Some moments become memories,
+                and some memories become forever.
+            </p>
+
+            <div class="photo-gallery">
+
+                <!-- Add your photos here -->
+
+                <div class="photo-card">
+                    <img src="assets/Y1.jpg" alt="Our Memory 1">
+                    <p>Special Moment ❤️</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/Y2.jpg" alt="Our Memory 2">
+                    <p> Beautiful Memory 🥰</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/Y3.jpg" alt="Our Memory 3">
+                    <p>My Love Wife 💗</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/Y4.jpg" alt="Our Memory 3">
+                    <p>My  Jana  💗</p>
+                </div>
+
+            </div>
+
+            <button class="next-btn" data-next="sorrySection">
+                Next Surprise 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 4: SPECIAL SORRY -->
+    <!-- ============================= -->
+
+    <section id="sorrySection" class="section">
+
+        <div class="content-card">
+
+            <div class="sorry-icon">🥺</div>
+
+            <h1>A Little Sorry For You</h1>
+
+            <p>
+                Before celebrating your special day,
+                there is something I want to tell you.
+            </p>
+
+            <div class="sorry-message">
+
+                <p>
+                    I know sometimes I make mistakes
+                    and sometimes I may hurt you.
+                </p>
+
+                <p>
+                    But please believe me,
+                    hurting you was never my intention.
+                </p>
+
+                <p>
+                    I am truly sorry for everything
+                    that made you sad.
+                </p>
+
+                <h2>Can You Forgive Me? ❤️</h2>
+
+            </div>
+
+            <button class="next-btn" data-next="letterSection">
+                One More Thing For You 💗
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 5: LOVE LETTER -->
+    <!-- ============================= -->
+
+    <section id="letterSection" class="section">
+
+        <div class="content-card">
+
+            <div class="envelope">💌</div>
+
+            <h1>A Letter From My Heart</h1>
+
+            <p>
+                There are some feelings
+                that words cannot fully express.
+            </p>
+
+            <button id="openLetterBtn">
+                Open Your Letter 💗
+            </button>
+
+            <div id="loveLetter" class="love-letter hidden">
+
+                <h2>My Dearest Princess ❤️</h2>
+
+                <p>
+                    You are one of the most beautiful
+                    parts of my life.
+                </p>
+
+                <p>
+                    Your smile makes my day brighter
+                    and your happiness means everything
+                    to me.
+                </p>
+
+                <p>
+                    I may not be perfect,
+                    but my feelings for you are real.
+                </p>
+
+                <p>
+                    Thank you for being in my life.
+                    I want to make more beautiful
+                    memories with you.
+                </p>
+
+                <h2>Always Yours ❤️</h2>
+
+            </div>
+
+            <button class="next-btn" data-next="reasonsSection">
+                Next Surprise 🌹
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 6: REASONS I LOVE YOU -->
+    <!-- ============================= -->
+
+    <section id="reasonsSection" class="section">
+
+        <div class="content-card">
+
+            <h1>Reasons Why I Love You ❤️</h1>
+
+            <p>
+                There are countless reasons,
+                but here are a few.
+            </p>
+
+            <div class="reasons-container">
+
+                <div class="reason-card">
+                    <span>😊</span>
+                    <h3>Your Beautiful Smile</h3>
+                </div>
+
+                <div class="reason-card">
+                    <span>🥰</span>
+                    <h3>Your Cuteness</h3>
+                </div>
+
+                <div class="reason-card">
+                    <span>💗</span>
+                    <h3>Your Caring Nature</h3>
+                </div>
+
+                <div class="reason-card">
+                    <span>🌍</span>
+                    <h3>Everything About You</h3>
+                </div>
+
+            </div>
+
+            <button class="next-btn" data-next="birthdaySection">
+                The Final Surprise 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECTION 7: FINAL BIRTHDAY -->
+    <!-- ============================= -->
+
+    <section id="birthdaySection" class="section">
+
+        <div class="birthday-card">
+
+            <div class="birthday-icon">🎂</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <h2>My Beautiful Princess ❤️</h2>
+
+            <p>
+                May your life always be filled
+                with happiness, love and endless smiles.
+            </p>
+
+            <p class="final-message">
+                You are special today,
+                tomorrow and forever.
+            </p>
+
+            <div class="celebration">
+                🎉 🎈 🎊 🎁 🎉
+            </div>
+
+            <h2>I Love You So Much! 💖</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
